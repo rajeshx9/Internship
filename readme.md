@@ -1,0 +1,12 @@
+required steps to create a portfolio website
+
+1. HEADER
+2. ABOUT SECCTION
+3. SKILL SECTION
+4. PROJECT SECTION 
+    I. PROJECT - 1
+    II. PROJECT - 2
+    III. PROJECT - 3
+5. RESUME SECTION
+6. CONTACT SECTION
+7. FOOTER
